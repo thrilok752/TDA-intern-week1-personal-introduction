@@ -1,1 +1,1 @@
-#no exteernal pakages required only python 3.x
+#no external packages required only python 3.x
